@@ -8,7 +8,7 @@ public class Main {
 //        list.add(23);
 //        System.out.println(list);
 
-//        Basics list = new Basics();
+//        Insertion list = new Insertion();
 //        list.insertAtFirst(3);
 //        list.insertAtFirst(2);
 //        list.insertAtFirst(8);
@@ -16,11 +16,11 @@ public class Main {
 //        list.display();
 //        int ans= list.sizeOfList();
 //        System.out.println(ans);
-//        list.insertLast(99);
+//        list.insertAtLast(99);
 ////        list.insertLast(90);
 ////        list.insert(100, 3);
 //        list.display();
-//        System.out.println(list.deleteFirst());
+//        System.out.println(list.sizeOfList());
 //        list.display();
 //        System.out.println(list.deleteLast());
 //        list.display();
